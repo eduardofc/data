@@ -36,7 +36,7 @@ sobre los datos originales pertenecen a sus autores.
 
 - **`amazon_electronics.csv`**, **`amazon_home.csv`**, **`amazon_sports.csv`**
   - Fuente: *The Multilingual Amazon Reviews Corpus* — Keung, P. et al. (2020). EMNLP. Reseñas en español.
-  - Licencia: t�rminos propios de Amazon, solo para investigación no comercial. Verificar si permite la redistribución.
+  - Licencia: términos propios de Amazon, solo para investigación no comercial. Verificar si permite la redistribución.
   - Cambios: filtrado por categoría de producto y selección de columnas.
 
 - **`boston.csv`**
