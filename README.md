@@ -7,8 +7,6 @@ no deben considerarse una copia fiel de los datos originales. Cada fichero indic
 original, su licencia y, cuando procede, los principales cambios realizados. Los derechos
 sobre los datos originales pertenecen a sus autores.
 
-> ⚠️ = información pendiente de completar o verificar.
-
 ## Datasets
 
 - **`AF-SL-TablasGarantiasHogar-Completo-Modalidad14-v11-CAS.pdf`**,
@@ -20,12 +18,12 @@ sobre los datos originales pertenecen a sus autores.
 
 - **`IMDB_Dataset1.csv`**, **`IMDB_Dataset2.csv`**, **`IMDB_Dataset3.csv`**
   - Fuente: *Large Movie Review Dataset* — Maas, A. et al. (2011). *Learning Word Vectors for Sentiment Analysis*. ACL. https://ai.stanford.edu/~amaas/data/sentiment/ (versión "IMDB Dataset of 50K Movie Reviews" de Kaggle).
-  - Licencia: ⚠️ sin licencia explícita; se distribuye para investigación citando el artículo.
+  - Licencia: sin licencia explícita; se distribuye para investigación citando el artículo.
   - Cambios: el dataset de 50.000 reseñas dividido en tres ficheros.
 
 - **`MtWashingtonDailyTemps.csv`**
-  - Fuente: ⚠️ pendiente (datos diarios de temperatura y viento del Mount Washington, dic. 2014 – dic. 2018).
-  - Licencia: ⚠️ pendiente.
+  - Fuente: pendiente (datos diarios de temperatura y viento del Mount Washington, dic. 2014 – dic. 2018).
+  - Licencia: pendiente.
 
 - **`airbnb_2019.csv`**, **`airbnb_2019_2.csv`**
   - Fuente: Inside Airbnb — New York City, 2019. http://insideairbnb.com (versión "New York City Airbnb Open Data" de Kaggle).
@@ -38,7 +36,7 @@ sobre los datos originales pertenecen a sus autores.
 
 - **`amazon_electronics.csv`**, **`amazon_home.csv`**, **`amazon_sports.csv`**
   - Fuente: *The Multilingual Amazon Reviews Corpus* — Keung, P. et al. (2020). EMNLP. Reseñas en español.
-  - Licencia: ⚠️ términos propios de Amazon, solo para investigación no comercial. Verificar si permite la redistribución.
+  - Licencia: t�rminos propios de Amazon, solo para investigación no comercial. Verificar si permite la redistribución.
   - Cambios: filtrado por categoría de producto y selección de columnas.
 
 - **`boston.csv`**
@@ -50,7 +48,7 @@ sobre los datos originales pertenecen a sus autores.
 
 - **`diabetes.csv`**
   - Fuente: *Pima Indians Diabetes Database* — National Institute of Diabetes and Digestive and Kidney Diseases. Smith, J. W. et al. (1988).
-  - Licencia: ⚠️ verificar (CC0 en Kaggle).
+  - Licencia: verificar (CC0 en Kaggle).
   - Cambios: subconjunto de filas de `pima-indians-diabetes.csv` (551 de 768) modificado con fines didácticos.
 
 - **`diabetes_reg.csv`**
@@ -78,11 +76,11 @@ sobre los datos originales pertenecen a sus autores.
 
 - **`house_pricing_79.csv`**, **`house_princing_79_description.txt`**
   - Fuente: De Cock, D. (2011). *Ames, Iowa: Alternative to the Boston Housing Data*. Journal of Statistics Education, 19(3). Versión de la competición de Kaggle "House Prices: Advanced Regression Techniques".
-  - Licencia: ⚠️ verificar reglas de la competición de Kaggle.
+  - Licencia: verificar reglas de la competición de Kaggle.
 
 - **`imdb_comments.csv`**
   - Fuente: *Large Movie Review Dataset* — Maas, A. et al. (2011). ACL. https://ai.stanford.edu/~amaas/data/sentiment/
-  - Licencia: ⚠️ sin licencia explícita; se distribuye para investigación citando el artículo.
+  - Licencia: sin licencia explícita; se distribuye para investigación citando el artículo.
   - Cambios: subconjunto de reseñas.
 
 - **`impago_tarjetas.csv`**
@@ -101,15 +99,15 @@ sobre los datos originales pertenecen a sus autores.
 
 - **`melb_data.csv`**
   - Fuente: *Melbourne Housing Snapshot* (Kaggle, Dans Becker), basado en *Melbourne Housing Market* de Tony Pino.
-  - Licencia: CC BY-NC-SA 4.0. ⚠️ Verificar; si se confirma, este fichero se redistribuye bajo la misma licencia y sin fines comerciales.
+  - Licencia: CC BY-NC-SA 4.0. Verificar; si se confirma, este fichero se redistribuye bajo la misma licencia y sin fines comerciales.
 
 - **`opl_programming_language.csv`**, **`opl_programming_language_2.csv`**
-  - Fuente: ⚠️ pendiente (preguntas y respuestas sobre el lenguaje OPL de Psion).
+  - Fuente: pendiente (preguntas y respuestas sobre el lenguaje OPL de Psion).
   - Cambios: `opl_programming_language.csv` usa formato de prompt `[INST]`; `_2` usa columnas `question`/`response`.
 
 - **`pima-indians-diabetes.csv`**
   - Fuente: *Pima Indians Diabetes Database* — National Institute of Diabetes and Digestive and Kidney Diseases. Smith, J. W. et al. (1988).
-  - Licencia: ⚠️ verificar (CC0 en Kaggle).
+  - Licencia: verificar (CC0 en Kaggle).
   - Cambios: columnas renombradas.
 
 - **`reservas_hotel.csv`**, **`reservas_hotel2.csv`**, **`reservas_hotel_2.csv`**
@@ -123,9 +121,9 @@ sobre los datos originales pertenecen a sus autores.
 
 - **`titanic-2.csv`**
   - Fuente: competición de Kaggle "Titanic – Machine Learning from Disaster" (`train.csv`).
-  - Licencia: ⚠️ verificar reglas de la competición de Kaggle.
+  - Licencia: verificar reglas de la competición de Kaggle.
   - Cambios: añadida la columna `Title` extraída del nombre.
 
 - **`weather_usa.csv`**
-  - Fuente: ⚠️ pendiente (precipitación, temperatura y horas de sol por estado de EE. UU.).
-  - Licencia: ⚠️ pendiente.
+  - Fuente: pendiente (precipitación, temperatura y horas de sol por estado de EE. UU.).
+  - Licencia: pendiente.
