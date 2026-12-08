@@ -104,7 +104,7 @@ sobre los datos originales pertenecen a sus autores.
   - Licencia: CC BY-NC-SA 4.0. ⚠️ Verificar; si se confirma, este fichero se redistribuye bajo la misma licencia y sin fines comerciales.
 
 - **`opl_programming_language.csv`**, **`opl_programming_language_2.csv`**
-  - Fuente: ⚠️ pendiente (preguntas y respuestas sobre el lenguaje OPL de Psion; ¿elaboración propia?).
+  - Fuente: ⚠️ pendiente (preguntas y respuestas sobre el lenguaje OPL de Psion).
   - Cambios: `opl_programming_language.csv` usa formato de prompt `[INST]`; `_2` usa columnas `question`/`response`.
 
 - **`pima-indians-diabetes.csv`**
