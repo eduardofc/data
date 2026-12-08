@@ -68,7 +68,7 @@ sobre los datos originales pertenecen a sus autores.
   - Cambios: muestra de 10.000 pares de frases inglés–español.
 
 - **`flights.csv`**
-  - Fuente: paquete de R `pnwflights14` (vuelos desde Portland y Seattle, 2014), de Chester Ismay. https://github.com/ismayc/pnwflights14
+  - Fuente: paquete de R `pnwflights14` (vuelos desde Portland y Seattle, 2014), de Chester Ismay y Hadley Wickham. https://github.com/ismayc/pnwflights14
   - Licencia: CC0 1.0.
 
 - **`horse.csv`**, **`horse2.csv`**
