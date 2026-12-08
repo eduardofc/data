@@ -1,9 +1,11 @@
 # data
 
 Colección de datasets públicos para prácticas de análisis de datos y machine learning.
-La mayoría han sido **modificados** respecto al original (traducción de columnas, selección
-de filas o columnas, limpieza, etc.). Cada fichero indica su fuente original, su licencia
-y los cambios realizados. Los derechos sobre los datos originales pertenecen a sus autores.
+La mayoría han sido **modificados con fines didácticos** respecto al original (traducción de
+columnas, selección de filas o columnas, limpieza, introducción de valores, etc.), por lo que
+no deben considerarse una copia fiel de los datos originales. Cada fichero indica su fuente
+original, su licencia y, cuando procede, los principales cambios realizados. Los derechos
+sobre los datos originales pertenecen a sus autores.
 
 > ⚠️ = información pendiente de completar o verificar.
 
@@ -49,7 +51,7 @@ y los cambios realizados. Los derechos sobre los datos originales pertenecen a s
 - **`diabetes.csv`**
   - Fuente: *Pima Indians Diabetes Database* — National Institute of Diabetes and Digestive and Kidney Diseases. Smith, J. W. et al. (1988).
   - Licencia: ⚠️ verificar (CC0 en Kaggle).
-  - Cambios: subconjunto de filas de `pima-indians-diabetes.csv` (551 de 768). ⚠️ Indicar criterio.
+  - Cambios: subconjunto de filas de `pima-indians-diabetes.csv` (551 de 768) modificado con fines didácticos.
 
 - **`diabetes_reg.csv`**
   - Fuente: `sklearn.datasets.load_diabetes` de scikit-learn — Efron, B. et al. (2004). *Least Angle Regression*. Annals of Statistics.
@@ -66,8 +68,8 @@ y los cambios realizados. Los derechos sobre los datos originales pertenecen a s
   - Cambios: muestra de 10.000 pares de frases inglés–español.
 
 - **`flights.csv`**
-  - Fuente: ⚠️ verificar — parece el paquete de R `pnwflights14` (vuelos desde Portland y Seattle, 2014), de Chester Ismay.
-  - Licencia: ⚠️ pendiente.
+  - Fuente: paquete de R `pnwflights14` (vuelos desde Portland y Seattle, 2014), de Chester Ismay. https://github.com/ismayc/pnwflights14
+  - Licencia: CC0 1.0.
 
 - **`horse.csv`**, **`horse2.csv`**
   - Fuente: *Horse Colic* — McLeish, M. y Cecile, M. UCI Machine Learning Repository. https://doi.org/10.24432/C58W2F
